@@ -1,0 +1,13 @@
+""" Media
+Escribir una función que reciba una 
+muestra de números en una lista y 
+devuelva su media"""
+
+def media(lista):
+    total = 0
+    for i in lista:
+        total = total + i
+    return total // len(lista)
+
+
+print(media([10, 20, 30, 40]))
